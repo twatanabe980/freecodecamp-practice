@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Event Hub</title>
+</head>
+
+<body>
+  <header>
+    <h1>Event Hub</h1>
+
+    <nav>
+      <ul>
+        <li><a href="#upcoming-events">Upcoming Events</a></li>
+        <li><a href="#past-events">Past Events</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="upcoming-events">
+      <h2>Upcoming Events</h2>
+
+      <article>
+        <h3>Tomorrowland 2026</h3>
+        <p>Tomorrowland makes its Asian debut in Thailand in 2026.</p>
+        <img
+          src="https://images.openai.com/static-rsc-4/njRgpVTIDxyCzxMAbdc9LjwGTJAteIFtfVDWW4L-HlBmkhh4C49XqG77uvXIKuIr0gJ6yzcLStnBdmH3vMK0r3Z_l0dU_bux5f8PnuueZiTLSvRpwMqMxoRb-q5OBWmd7YP87ACoJVYbBEi7jpixPMG6K4vidPSz05cCw7NHjbsNyvZwkzXlc_pi4p2V_LNj?purpose=fullsize"
+          alt="Tomorrowland 2026">
+      </article>
+
+      <article>
+        <h3>Coachella 2026</h3>
+        <p>A world-famous music and arts festival in California.</p>
+        <img
+          src="https://images.openai.com/static-rsc-4/6V10BYGYn5gpgsgr_IS_i3QyGiLBzFFG2fOfriFasHcu1oD4PZ7OozmCvgt0nEo1YD9QzhaqWS4gzw-e1W9XbYtyje-24UsyYFJQD_RuN0eH2jeeOntoIOErXyXZi8SX4j-swLPePd_fZj2iZpVtSXGOrpNHf3mjM3LsZk3QafswumpvSquJo5XboAbVMhN7?purpose=fullsize"
+          alt="Coachella 2026">
+      </article>
+    </section>
+
+    <section id="past-events">
+      <h2>Past Events</h2>
+
+      <article>
+        <h3>Tomorrowland 2025</h3>
+        <p>Famous for its music, fashion, and vibrant atmosphere.</p>
+        <img
+          src="https://edmmaxx.com/wp-content/uploads/2025/01/1-9.jpg"
+          alt="Tomorrowland 2025">
+      </article>
+
+      <article>
+        <h3>Coachella 2017</h3>
+        <p>Held annually in California, USA.</p>
+        <img
+          src="https://media.pitchfork.com/photos/5df07bc086d8e90008993d22/2:1/w_2240,c_limit/Coachella.jpg"
+          alt="Coachella 2017">
+      </article>
+    </section>
+  </main>
+</body>
+
+</html>
